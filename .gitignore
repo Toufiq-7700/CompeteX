@@ -1,0 +1,27 @@
+# Node / React
+node_modules/
+build/
+dist/
+.env.local
+.env
+npm-debug.log
+yarn-error.log
+
+# PHP
+vendor/
+
+# Uploads / storage
+uploads/
+
+# IDE / editor
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# System / OS
+.DS_Store
+Thumbs.db
+
+# Misc
+debug_output.txt
